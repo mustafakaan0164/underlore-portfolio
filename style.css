@@ -1,0 +1,501 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+
+:root {
+    --black: #0b0b0b;
+    --dark: #111111;
+    --gold: #c9a45c;
+    --white: #f5f1e9;
+    --gray: #aaa49a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(11, 11, 11, 0.96);
+    border-bottom: 1px solid rgba(201, 164, 92, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: var(--white);
+    text-decoration: none;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.navbar nav {
+    display: flex;
+    gap: 35px;
+}
+
+.navbar nav a {
+    color: var(--gray);
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: var(--gold);
+}
+
+.reserve-button {
+    color: var(--gold);
+    text-decoration: none;
+    border: 1px solid var(--gold);
+    padding: 12px 22px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.reserve-button:hover {
+    background: var(--gold);
+    color: var(--black);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    color: var(--gold);
+    border: none;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    padding: 90px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(50px, 6vw, 82px);
+    line-height: 1.05;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+    font-style: italic;
+}
+
+.description {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 2;
+    max-width: 430px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.gold-button,
+.outline-button {
+    display: inline-block;
+    padding: 16px 25px;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.gold-button {
+    background: var(--gold);
+    color: var(--black);
+}
+
+.gold-button:hover {
+    background: #e1bd78;
+    transform: translateY(-3px);
+}
+
+.outline-button {
+    border: 1px solid var(--gold);
+    color: var(--gold);
+}
+
+.outline-button:hover {
+    background: var(--gold);
+    color: var(--black);
+}
+
+.hero-image {
+    width: 340px;
+    height: 400px;
+    padding: 8px;
+    border: 1px solid var(--gold);
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 100px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.about {
+    background: var(--dark);
+}
+
+.about > p:last-child {
+    max-width: 650px;
+    margin: auto;
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 2.2;
+}
+
+/* MENU */
+
+.menu {
+    background: var(--black);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 55px;
+}
+
+.menu-card {
+    background: #141414;
+    padding: 15px 15px 30px;
+    border: 1px solid #27231c;
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gold);
+}
+
+.food-image {
+    height: 180px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+.food-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.menu-card:hover .food-image img {
+    transform: scale(1.06);
+}
+
+.menu-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.menu-card p {
+    color: var(--gray);
+    font-size: 11px;
+    margin-bottom: 18px;
+}
+
+.menu-card span {
+    color: var(--gold);
+    font-size: 14px;
+}
+
+/* RESERVATION */
+
+.contact {
+    background: var(--dark);
+}
+
+.contact > p:not(.eyebrow) {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 2;
+}
+
+.reservation-form {
+    max-width: 550px;
+    margin: 40px auto 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.reservation-form input,
+.reservation-form select,
+.reservation-form textarea {
+    width: 100%;
+    padding: 17px;
+    background: #191919;
+    color: var(--white);
+    border: 1px solid #393126;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+}
+
+.reservation-form input:focus,
+.reservation-form select:focus,
+.reservation-form textarea:focus {
+    border-color: var(--gold);
+}
+
+.reservation-form input::placeholder,
+.reservation-form textarea::placeholder {
+    color: var(--gray);
+}
+
+.reservation-form textarea {
+    grid-column: 1 / -1;
+    resize: vertical;
+    min-height: 110px;
+}
+
+.reservation-form button {
+    grid-column: 1 / -1;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 40px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #080808;
+    border-top: 1px solid rgba(201, 164, 92, 0.15);
+}
+
+footer p {
+    color: var(--gray);
+    font-size: 11px;
+}
+
+/* ANIMATIONS */
+
+.hero-content {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.9s ease, transform 0.9s ease;
+}
+
+body.page-loaded .hero-content {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .navbar nav {
+        gap: 18px;
+    }
+
+    .hero {
+        padding: 70px 6%;
+        gap: 30px;
+    }
+
+    .hero-image {
+        width: 300px;
+        height: 360px;
+    }
+
+    .menu-grid {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .navbar {
+        min-height: 75px;
+    }
+
+    .menu-toggle {
+        display: block;
+        order: 3;
+    }
+
+    .navbar nav {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        padding: 25px;
+        background: #111;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        border-bottom: 1px solid var(--gold);
+    }
+
+    .navbar nav.active {
+        display: flex;
+    }
+
+    .reserve-button {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 7%;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .description {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 330px;
+        height: 300px;
+    }
+
+    .section {
+        padding: 75px 7%;
+    }
+
+    .section h2 {
+        font-size: 38px;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .food-image {
+        height: 220px;
+    }
+
+    .reservation-form {
+        grid-template-columns: 1fr;
+    }
+
+    .reservation-form textarea,
+    .reservation-form button {
+        grid-column: 1;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
+
+/* HAREKET AZALTMA TERCİHİ */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}

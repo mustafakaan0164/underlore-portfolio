@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NOIRÉ - Özel lezzetler, unutulmaz deneyimler.">
+
+    <title>NOIRÉ | Fine Dining</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <a href="#home" class="logo">NOIRÉ<span>.</span></a>
+
+    <nav id="navMenu">
+        <a href="#home">Ana Sayfa</a>
+        <a href="#about">Hakkımızda</a>
+        <a href="#menu">Menümüz</a>
+        <a href="#contact">İletişim</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Menüyü aç" aria-expanded="false">
+        ☰
+    </button>
+
+    <a href="#contact" class="reserve-button">Rezervasyon</a>
+
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">FINE DINING EXPERIENCE</p>
+
+            <h1>
+                Lezzetin
+                <span>sanatla</span>
+                buluştuğu yer.
+            </h1>
+
+            <p class="description">
+                Özenle seçilmiş malzemeler, eşsiz sunumlar
+                ve unutulmaz bir gastronomi deneyimi.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#menu" class="gold-button">Menüyü Keşfet</a>
+                <a href="#about" class="outline-button">Hikâyemiz</a>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="images/restaurant.jpg"
+                alt="NOIRÉ restoran iç mekânı">
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+
+        <p class="eyebrow">OUR STORY</p>
+
+        <h2>Her tabakta bir hikâye.</h2>
+
+        <p>
+            NOIRÉ, geleneksel lezzetleri modern gastronomi
+            anlayışıyla buluşturan özel bir restoran konseptidir.
+            Her ayrıntıda kaliteyi ve zarafeti ön planda tutuyoruz.
+        </p>
+
+    </section>
+
+    <!-- MENU -->
+    <section class="menu section" id="menu">
+
+        <p class="eyebrow">OUR MENU</p>
+
+        <h2>Şefin Seçimleri</h2>
+
+        <div class="menu-grid">
+
+            <article class="menu-card">
+
+                <div class="food-image">
+                    <img src="images/steak.jpg" alt="Signature Steak">
+                </div>
+
+                <h3>Signature Steak</h3>
+                <p>Özel sos ve mevsim sebzeleriyle.</p>
+                <span>₺850</span>
+
+            </article>
+
+            <article class="menu-card">
+
+                <div class="food-image">
+                    <img src="images/pasta.jpg" alt="Truffle Pasta">
+                </div>
+
+                <h3>Truffle Pasta</h3>
+                <p>Trüf aroması ve parmesan eşliğinde.</p>
+                <span>₺620</span>
+
+            </article>
+
+            <article class="menu-card">
+
+                <div class="food-image">
+                    <img src="images/dessert.jpg" alt="Golden Dessert">
+                </div>
+
+                <h3>Golden Dessert</h3>
+                <p>Şefin özel tatlı sunumu.</p>
+                <span>₺390</span>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- RESERVATION -->
+    <section class="contact section" id="contact">
+
+        <p class="eyebrow">RESERVATION</p>
+
+        <h2>Özel bir akşam sizi bekliyor.</h2>
+
+        <p>NOIRÉ'de yerinizi ayırtmak için formu doldurun.</p>
+
+        <form id="reservationForm" class="reservation-form">
+
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Adınız ve soyadınız"
+                required
+            >
+
+            <input
+                type="email"
+                id="customerEmail"
+                placeholder="E-posta adresiniz"
+                required
+            >
+
+            <input
+                type="date"
+                id="reservationDate"
+                required
+            >
+
+            <select id="guestCount" required>
+                <option value="">Kişi sayısı seçin</option>
+                <option value="1">1 kişi</option>
+                <option value="2">2 kişi</option>
+                <option value="3">3 kişi</option>
+                <option value="4">4 kişi</option>
+                <option value="5">5 kişi</option>
+                <option value="6">6 kişi</option>
+                <option value="7+">7 veya daha fazla</option>
+            </select>
+
+            <select id="reservationTime" required>
+                <option value="">Saat seçin</option>
+                <option value="18:00">18:00</option>
+                <option value="19:00">19:00</option>
+                <option value="20:00">20:00</option>
+                <option value="21:00">21:00</option>
+                <option value="22:00">22:00</option>
+            </select>
+
+            <textarea
+                id="reservationNote"
+                placeholder="Özel istekleriniz veya notunuz (isteğe bağlı)"
+                rows="4"
+            ></textarea>
+
+            <button type="submit" class="gold-button">
+                E-posta ile Rezervasyon Gönder
+            </button>
+
+        </form>
+
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+
+    <a href="#home" class="logo">NOIRÉ<span>.</span></a>
+
+    <p>© 2026 NOIRÉ. Demo restoran projesi.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
